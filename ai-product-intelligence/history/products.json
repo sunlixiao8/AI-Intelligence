@@ -1,4 +1,14 @@
 {
+  "indiehackers.com/products": {
+    "featured_count": 1,
+    "first_featured": "2026-12-11",
+    "last_featured": "2026-12-11",
+    "last_score": 13,
+    "name": "Games and Entertainment +14% 466 products · $742 median",
+    "source_name": "Indie Hackers Products",
+    "source_url": "https://www.indiehackers.com/products",
+    "url": "https://www.indiehackers.com/products?does=ent"
+  },
   "salesguy.com": {
     "featured_count": 1,
     "first_featured": "2026-09-09",
@@ -78,6 +88,16 @@
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/3ak-track-field"
+  },
+  "trustmrr.com/startup/3am-texts": {
+    "featured_count": 1,
+    "first_featured": "2026-12-11",
+    "last_featured": "2026-12-11",
+    "last_score": 11,
+    "name": "3am Texts",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/3am-texts"
   },
   "trustmrr.com/startup/aarivi": {
     "featured_count": 1,
@@ -2658,6 +2678,16 @@
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/igmsg"
+  },
+  "trustmrr.com/startup/imagetocaption-ai": {
+    "featured_count": 1,
+    "first_featured": "2026-12-11",
+    "last_featured": "2026-12-11",
+    "last_score": 14,
+    "name": "Imagetocaption AI",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/imagetocaption-ai"
   },
   "trustmrr.com/startup/imposter-ai": {
     "featured_count": 1,
@@ -6178,6 +6208,16 @@
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/volumebooster"
+  },
+  "trustmrr.com/startup/voyasim": {
+    "featured_count": 1,
+    "first_featured": "2026-12-11",
+    "last_featured": "2026-12-11",
+    "last_score": 11,
+    "name": "Voyasim",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/voyasim"
   },
   "trustmrr.com/startup/vruum": {
     "featured_count": 1,
