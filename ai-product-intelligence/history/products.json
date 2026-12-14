@@ -700,10 +700,10 @@
     "url": "https://trustmrr.com/startup/audiorefine"
   },
   "trustmrr.com/startup/autoreels-ai": {
-    "featured_count": 1,
+    "featured_count": 2,
     "first_featured": "2026-09-01",
-    "last_featured": "2026-09-01",
-    "last_score": 14,
+    "last_featured": "2026-12-14",
+    "last_score": 12,
     "name": "Autoreels AI",
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
@@ -1898,6 +1898,16 @@
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/easyslice-ai-llc"
+  },
+  "trustmrr.com/startup/ebookstudioai": {
+    "featured_count": 1,
+    "first_featured": "2026-12-14",
+    "last_featured": "2026-12-14",
+    "last_score": 14,
+    "name": "Ebookstudioai",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/ebookstudioai"
   },
   "trustmrr.com/startup/ecom-nation": {
     "featured_count": 1,
@@ -5029,6 +5039,16 @@
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/selltora"
   },
+  "trustmrr.com/startup/senteur": {
+    "featured_count": 1,
+    "first_featured": "2026-12-14",
+    "last_featured": "2026-12-14",
+    "last_score": 11,
+    "name": "Senteur",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/senteur"
+  },
   "trustmrr.com/startup/seo-suite-ai": {
     "featured_count": 1,
     "first_featured": "2026-12-12",
@@ -5068,6 +5088,16 @@
     "source_name": "TrustMRR",
     "source_url": "https://trustmrr.com/",
     "url": "https://trustmrr.com/startup/sequel"
+  },
+  "trustmrr.com/startup/sewly": {
+    "featured_count": 1,
+    "first_featured": "2026-12-14",
+    "last_featured": "2026-12-14",
+    "last_score": 11,
+    "name": "Sewly",
+    "source_name": "TrustMRR",
+    "source_url": "https://trustmrr.com/",
+    "url": "https://trustmrr.com/startup/sewly"
   },
   "trustmrr.com/startup/sferica-trading-automation-llc": {
     "featured_count": 1,
